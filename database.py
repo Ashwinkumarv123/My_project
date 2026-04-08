@@ -9,4 +9,4 @@ SessionLocal = sessionmaker(bind=engine, autocommit=False, autoflush=False)
 
 Base = declarative_base()
 
-print("Database connection established successfully")
+print("Database connection established successfullyy")
